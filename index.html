@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#04090c">
+  <meta name="description" content="AXIOM — Beyond the Limits of Reality. A speculative scientific research experience exploring quantum systems, advanced energy, spatial intelligence, and dimensional science.">
+  <title>AXIOM — Beyond the Limits of Reality</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%237cfaff' d='M0 30 18 10h9L9 30zm14 0 18-20h7L21 30z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles/fonts.css?v=3">
+  <link rel="stylesheet" href="styles/opening.css?v=3">
+  <link rel="stylesheet" href="styles/main.css?v=3">
+</head>
+<body>
+  <!-- Preserved SVG outline filter used for signature hollow typography -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="outline" color-interpolation-filters="sRGB" x="-20%" y="-20%" width="140%" height="140%">
+        <feMorphology operator="dilate" radius="1" in="SourceAlpha" result="edge"/>
+        <feMorphology operator="erode" radius="1" in="SourceAlpha" result="inside"/>
+        <feComposite operator="out" in="edge" in2="inside" result="trace"/>
+        <feFlood flood-color="white"/>
+        <feComposite operator="in" in2="trace"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Persistent Adaptive Navigation Header -->
+  <header id="site-header" data-theme="opening">
+    <div class="header-left">
+      <button class="logo" aria-label="Axiom home" data-go="0">
+        <svg viewBox="0 0 78 24" fill="currentColor" aria-hidden="true">
+          <path d="M0 24 33 1H47L18 24ZM26 24 53 1H64L40 24ZM46 24 69 1H77L56 24Z"/>
+        </svg>
+        <span>AXIOM</span>
+      </button>
+      <span class="header-section-indicator" id="header-section-indicator" aria-live="polite">DIMENSION_001</span>
+    </div>
+
+    <div class="header-links" aria-label="Primary navigation">
+      <button type="button" data-nav="overview" data-go="1">Overview</button>
+      <a href="#sec-technologies" data-nav="technologies" data-scroll-to="#sec-technologies">Technologies</a>
+      <a href="#sec-research" data-nav="research" data-scroll-to="#sec-research">Research</a>
+      <a href="#sec-intelligence" data-nav="intelligence" data-scroll-to="#sec-intelligence">Intelligence</a>
+      <a href="#sec-archive" data-nav="archive" data-scroll-to="#sec-archive">Archive</a>
+    </div>
+
+    <nav aria-label="System controls">
+      <button class="nav-replay" type="button" data-replay aria-label="Replay opening sequence">↻ Replay</button>
+      <button class="audio" type="button" data-audio-toggle aria-label="Sound" aria-pressed="false">
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="audio-label">Sound <b>off</b></span>
+      </button>
+      <em></em>
+      <button id="menu" type="button" aria-haspopup="dialog" aria-controls="index">
+        Menu <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       PRESERVED FOUR-SCENE OPENING SEQUENCE (Reactor -> Aperture -> Transit -> The Other Side)
+       ========================================================= -->
+  <section id="journey" aria-label="AXIOM Opening Sequence">
+    <div class="screen" data-mode="webgl">
+      <div id="visual" aria-hidden="true">
+        <img id="poster" alt="" hidden>
+        <canvas id="opening-canvas"></canvas>
+      </div>
+      <div id="shade"></div>
+
+      <section id="arrival" inert data-section="arrival" aria-label="Arrival — Dimension_002">
+        <img alt="A dark monolith suspended over a glacial lake in the mountains">
+        <div class="arrival-stage">
+          <div class="arrivalText">
+            <div class="status"><i></i>Dimension_002 / Arrival Confirmed<span></span></div>
+            <h2 class="arrival-headline">
+              <span class="line">Reality is</span>
+              <span class="line">only the</span>
+              <span class="line"><span class="outline-line">beginning</span><i class="accent-dot">.</i></span>
+            </h2>
+            <p class="arrival-desc">
+              Beyond the boundaries of conventional science lies an unexplored frontier. AXIOM exists to understand it, challenge it, and redefine what comes next.
+            </p>
+            <div class="arrival-cta-row">
+              <button class="primary" type="button" data-scroll-to="#sec-technologies">
+                Explore the Unknown
+                <svg viewBox="0 0 48 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M0 10H46M37 1l9 9-9 9"/>
+                </svg>
+              </button>
+              <button class="btn-ghost" type="button" data-scroll-to="#sec-manifesto">
+                Discover AXIOM
+                <svg viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M0 10H22M14 2l8 8-8 8"/>
+                </svg>
+              </button>
+              <button class="arrival-continue" type="button" data-go="0">
+                <svg viewBox="0 0 16 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true">
+                  <path d="M8 24V2M1 9l7-7 7 7"/>
+                </svg>
+                Return to reactor
+              </button>
+            </div>
+          </div>
+
+          <div class="arrival-bottom-rail" aria-label="Arrival status indicators">
+            <div class="arrival-tel-group">
+              <div class="tel-item is-lime"><i></i>Signal Established</div>
+              <div class="tel-item"><i></i>System Online</div>
+              <div class="tel-item"><i></i>Dimension_002</div>
+              <div class="tel-item"><i></i>Exploration Initiated</div>
+            </div>
+            <div class="coords">72.6846° N &nbsp; | &nbsp; 42.3971° E</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="guide" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <section id="origin" aria-label="Reactor">
+        <div class="titleGroup">
+          <div class="status"><i></i>System online<span></span></div>
+          <h1 aria-label="Beyond the limits of reality.">
+            <span>Beyond</span>
+            <span>The limits</span>
+            <span class="stroke">Of reality<i>.</i></span>
+          </h1>
+          <button class="primary" type="button" data-go="1">
+            Enter reactor
+            <svg viewBox="0 0 48 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M0 10H46M37 1l9 9-9 9"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="side">Dimension_001</div>
+
+        <button class="spot" id="coil" type="button" aria-expanded="false" aria-label="Inspect induction ring" aria-controls="detail"><i></i></button>
+        <button class="spot" id="shell" type="button" aria-expanded="false" aria-label="Inspect containment plates" aria-controls="detail"><i></i></button>
+
+        <aside id="detail" hidden>
+          <small></small>
+          <h2></h2>
+          <p></p>
+          <button type="button" aria-label="Close component details">×</button>
+        </aside>
+
+        <button class="scroll" type="button" data-go="1">
+          <svg viewBox="0 0 16 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true">
+            <path d="M8 0V22M1 15l7 7 7-7"/>
+          </svg>
+          Scroll to initiate
+        </button>
+
+        <div class="meter">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          Core output <b>98.7%</b>
+        </div>
+      </section>
+
+      <div id="progress" aria-label="Journey progress">
+        <span>01</span>
+        <div><i></i><i></i><i></i><i></i></div>
+        04
+      </div>
+      <div id="stage"></div>
+      <button id="skip" type="button" hidden>Skip intro ↗</button>
+      <div id="scan"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN WEBSITE — CONTINUES DIRECTLY FROM ARRIVAL INTO MANIFESTO
+       ========================================================= -->
+  <main id="axiom-main">
+
+    <!-- SECTION 02 — THE MANIFESTO -->
+    <section id="sec-manifesto" class="sec-manifesto ax-section" aria-label="The Manifesto">
+      <div class="manifesto-grid-bg" aria-hidden="true"></div>
+      <div class="wrap manifesto-top">
+        <p class="eyebrow"><span class="dot"></span>01 / OUR PURPOSE<span class="rule"></span></p>
+        <h2 class="manifesto-headline" id="manifesto-headline">
+          The unknown is not a limit.<br>It is an invitation.
+        </h2>
+
+        <div class="manifesto-body-grid">
+          <div class="manifesto-index-col">
+            <span class="mono-meta">AXIOM Doctrine</span>
+            <span class="mono-meta" style="color:var(--ice)">Speculative Science Division</span>
+            <span class="mono-meta">Status — Active Inquiry</span>
+          </div>
+          <div class="manifesto-prose-col">
+            <p class="lead-copy">
+              Progress begins where certainty ends. At AXIOM, we explore the questions that conventional systems cannot answer. Through experimental science, computational intelligence, and radical engineering, we challenge the boundaries of possibility.
+            </p>
+            <p class="body-copy">
+              Every discipline within our research environments is built around a quiet refusal to accept inherited limits as permanent laws. Observation yields hypothesis; hypothesis confronts physical reality inside controlled chambers designed to reveal what lies just outside familiar intuition.
+            </p>
+          </div>
+        </div>
+
+        <div class="manifesto-coda">
+          <p class="coda-dim">We do not predict the future.</p>
+          <p class="coda-bright">We investigate what it could become.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — BEYOND KNOWN SCIENCE -->
+    <section id="sec-technologies" class="sec-technologies ax-section" aria-label="Beyond Known Science">
+      <div class="wrap">
+        <div class="tech-intro-grid">
+          <div class="tech-intro-left">
+            <p class="eyebrow"><span class="dot"></span>02 / CORE TECHNOLOGIES<span class="rule"></span></p>
+            <h2 class="display-lg">Engineering the<br><span class="outline-text">impossible</span><i class="accent-dot">.</i></h2>
+          </div>
+          <div class="tech-intro-right">
+            <p class="lead-copy">
+              Four interconnected research disciplines. One shared ambition: to expand the boundaries of human understanding.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech 01: Quantum Systems (Wide left visual / Right editorial) -->
+      <article class="tech-band tech-band--quantum">
+        <div class="wrap">
+          <div class="tech-grid">
+            <div class="tech-visual-frame">
+              <div class="tech-hud-corner">
+                <span>Bloch State Lattice · Interactive</span>
+                <span id="quantum-readout">PHASE 1.00π</span>
+              </div>
+              <canvas id="viz-quantum" aria-label="Interactive Bloch sphere quantum phase visualization"></canvas>
+              <div class="tech-hud-bottom">
+                <span>Move pointer to steer axis</span>
+                <span>Conceptual Model</span>
+              </div>
+            </div>
+            <div class="tech-copy">
+              <span class="tech-num">01</span>
+              <h3 class="tech-title">Quantum Systems</h3>
+              <p class="body-copy">
+                Investigating computational architectures beyond classical limitations, where complexity becomes a new foundation for discovery.
+              </p>
+              <div class="tech-controls">
+                <label class="mono-meta" for="quantum-slider">Phase Coupling</label>
+                <input id="quantum-slider" class="tech-slider" type="range" min="0" max="1" step="0.01" value="0.5">
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tech 02: Advanced Energy (Narrow left copy / Bleed right wide canvas) -->
+      <article class="tech-band tech-band--energy">
+        <div class="wrap">
+          <div class="tech-grid">
+            <div class="tech-copy">
+              <span class="tech-num">02</span>
+              <h3 class="tech-title">Advanced Energy</h3>
+              <p class="body-copy">
+                Exploring next-generation energy systems designed around efficiency, stability, and experimental forms of power generation.
+              </p>
+              <div class="tech-controls">
+                <label class="mono-meta" for="energy-slider">Harmonic Mode</label>
+                <input id="energy-slider" class="tech-slider" type="range" min="0" max="1" step="0.01" value="0.5">
+              </div>
+            </div>
+            <div class="tech-visual-frame">
+              <div class="tech-hud-corner">
+                <span>Helical Confinement Field · Interactive</span>
+                <span id="energy-readout">MODE 6</span>
+              </div>
+              <canvas id="viz-energy" aria-label="Interactive magnetic plasma confinement torus visualization"></canvas>
+              <div class="tech-hud-bottom">
+                <span>Drag pointer across field</span>
+                <span>Simulated Flux</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tech 03: Spatial Intelligence (Panoramic canvas + split bottom) -->
+      <article class="tech-band tech-band--spatial">
+        <div class="wrap">
+          <div class="tech-visual-frame">
+            <div class="tech-hud-corner">
+              <span>Volumetric Field Reconstruction · Interactive</span>
+              <span id="spatial-coords">X 0.00  Y 0.00  Z 0.42</span>
+            </div>
+            <canvas id="viz-spatial" aria-label="Interactive volumetric topography reconstruction visualization"></canvas>
+            <div class="tech-hud-bottom">
+              <span>Move pointer to perturb elevation</span>
+              <span>Simulated Sensor Mesh</span>
+            </div>
+          </div>
+          <div class="tech-copy-row">
+            <div class="tech-title-block">
+              <span class="tech-num">03</span>
+              <h3 class="tech-title">Spatial Intelligence</h3>
+            </div>
+            <div class="tech-desc-block">
+              <p class="lead-copy">
+                Developing intelligent systems capable of interpreting, reconstructing, and interacting with complex spatial environments.
+              </p>
+              <div class="tech-spec-list">
+                <div class="tech-spec-item"><span>Topology</span><span>Adaptive Surface Lattice</span></div>
+                <div class="tech-spec-item"><span>Resolution</span><span>Real-Time Procedural Mesh</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tech 04: Dimensional Science (Centered circular manifold flanked by legends) -->
+      <article class="tech-band tech-band--dimensional">
+        <div class="wrap">
+          <div class="tech-grid">
+            <div class="tech-side-left">
+              <span class="tech-num">04</span>
+              <h3 class="tech-title">Dimensional Science</h3>
+              <p class="body-copy">
+                Investigating theoretical relationships between space, time, matter, and the fundamental structure of reality.
+              </p>
+            </div>
+            <div class="tech-orb-wrap">
+              <div class="tech-orb-meta">4D Tesseract Manifold</div>
+              <div class="tech-visual-frame">
+                <canvas id="viz-dimensional" aria-label="Interactive 4D tesseract projection visualization"></canvas>
+              </div>
+              <div class="tech-orb-caption">Pointer rotates XW / YW planes</div>
+            </div>
+            <div class="tech-side-right">
+              <div class="tech-spec-list">
+                <div class="tech-spec-item"><span>Projection</span><span>4D → 3D Perspective</span></div>
+                <div class="tech-spec-item"><span>Symmetry</span><span>16 Vertices · 32 Edges</span></div>
+                <div class="tech-spec-item"><span>State</span><span>Theoretical Study</span></div>
+              </div>
+              <div class="tech-controls">
+                <button id="dim-reset-btn" class="tech-toggle-btn" type="button">Reset Plane</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 04 — THE REACTOR (Scroll-Driven 3D Lab) -->
+    <section id="sec-reactor" class="sec-reactor ax-section" aria-label="The Reactor">
+      <div class="reactor-sticky">
+        <div class="reactor-fallback" aria-hidden="true"></div>
+        <canvas id="reactor-lab-canvas" aria-label="Interactive scroll-driven 3D AXIOM Reactor assembly"></canvas>
+        <div class="reactor-vignette" aria-hidden="true"></div>
+
+        <div id="reactor-annotations" class="reactor-annotations" aria-label="Reactor subsystem annotations"></div>
+
+        <div class="reactor-hud">
+          <div class="reactor-head">
+            <p class="eyebrow"><span class="dot"></span>03 / EXPERIMENTAL INFRASTRUCTURE<span class="rule"></span></p>
+            <h2 class="display-md">At the core<br>of discovery<i class="accent-dot">.</i></h2>
+            <p class="body-copy">
+              The AXIOM Reactor is a conceptual experimental platform designed to investigate the relationships between energy, information, and complex physical systems.
+            </p>
+            <button class="primary" type="button" data-scroll-to="#sec-architecture">
+              Explore the Architecture
+              <svg viewBox="0 0 48 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M0 10H46M37 1l9 9-9 9"/>
+              </svg>
+            </button>
+          </div>
+
+          <aside id="reactor-inspector" class="reactor-inspector" aria-live="polite">
+            <small>01 / SUBSYSTEM</small>
+            <h3>Core Architecture</h3>
+            <p>Concentric toroidal core housing engineered to isolate high-density plasma flux within a nested geometric aperture.</p>
+            <div class="rx-spec">CONCEPTUAL GEOMETRY · 12-SECTOR SYMMETRY · SIMULATED</div>
+          </aside>
+
+          <div class="reactor-bottom-bar">
+            <div class="reactor-steps" role="tablist" aria-label="Reactor inspection stages">
+              <button class="reactor-step is-active" type="button">01 Reveal</button>
+              <button class="reactor-step" type="button">02 Orbit</button>
+              <button class="reactor-step" type="button">03 Separate</button>
+              <button class="reactor-step" type="button">04 Energy Pathways</button>
+              <button class="reactor-step" type="button">05 Annotations</button>
+              <button class="reactor-step" type="button">06 Reassemble</button>
+            </div>
+            <div id="reactor-phase-readout" class="reactor-phase-readout">01 Reveal — Full assembly reveal</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 — ACTIVE RESEARCH -->
+    <section id="sec-research" class="sec-research ax-section" aria-label="Active Research">
+      <div class="wrap">
+        <div class="research-header">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>04 / RESEARCH PROGRAMS<span class="rule"></span></p>
+            <h2 class="display-lg">Questions without<br><span class="outline-text">boundaries</span><i class="accent-dot">.</i></h2>
+          </div>
+          <div class="research-disclaimer">Fictional Conceptual Research · Speculative Models</div>
+        </div>
+
+        <div class="project-list">
+          <!-- Project 01: Horizon -->
+          <article class="project-plate project-plate--01">
+            <button class="project-media" type="button" data-project="horizon" aria-label="Open Project Horizon research panel">
+              <img src="assets/images/project-horizon.jpg" loading="lazy" alt="Dark subterranean spatial observatory with suspended cyan lidar topography grid over black water">
+            </button>
+            <div class="project-info">
+              <span class="project-num">01</span>
+              <span class="project-cat">Spatial Intelligence</span>
+              <h3 class="project-name">Project Horizon</h3>
+              <p class="body-copy">Exploring computational models for environments beyond conventional spatial frameworks.</p>
+              <button class="inline-link project-open-btn" type="button" data-project="horizon">
+                Open Research Panel
+                <svg viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M0 10H22M14 2l8 8-8 8"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 02: Helix -->
+          <article class="project-plate project-plate--02">
+            <div class="project-info">
+              <span class="project-num">02</span>
+              <span class="project-cat">Artificial Intelligence</span>
+              <h3 class="project-name">Project Helix</h3>
+              <p class="body-copy">Investigating adaptive intelligence and the evolution of complex autonomous systems.</p>
+              <button class="inline-link project-open-btn" type="button" data-project="helix">
+                Open Research Panel
+                <svg viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M0 10H22M14 2l8 8-8 8"/>
+                </svg>
+              </button>
+            </div>
+            <button class="project-media" type="button" data-project="helix" aria-label="Open Project Helix research panel">
+              <img src="assets/images/project-helix.jpg" loading="lazy" alt="Monolithic matte-black titanium cryogenic neural compute core inside a vaulted dark concrete chamber">
+            </button>
+          </article>
+
+          <!-- Project 03: Singularity -->
+          <article class="project-plate project-plate--03">
+            <button class="project-media" type="button" data-project="singularity" aria-label="Open Project Singularity research panel">
+              <img src="assets/images/project-singularity.jpg" loading="lazy" alt="Concentric brushed dark titanium magnetic plasma confinement torus inside an ultra-clean research hall">
+            </button>
+            <div class="project-info">
+              <div>
+                <span class="project-num">03</span>
+                <span class="project-cat">Advanced Energy</span>
+                <h3 class="project-name">Project Singularity</h3>
+              </div>
+              <p class="body-copy">Studying experimental energy architectures and theoretical high-density systems.</p>
+              <button class="inline-link project-open-btn" type="button" data-project="singularity">
+                Open Research Panel
+                <svg viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M0 10H22M14 2l8 8-8 8"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 04: Aperture -->
+          <article class="project-plate project-plate--04">
+            <button class="project-media" type="button" data-project="aperture" aria-label="Open Project Aperture research panel">
+              <img src="assets/images/project-aperture.jpg" loading="lazy" alt="Colossal matte-black geometric ring portal suspended in a dark basalt vault under a cold cyan light beam">
+            </button>
+            <div class="project-info">
+              <span class="project-num">04</span>
+              <span class="project-cat">Dimensional Science</span>
+              <h3 class="project-name">Project Aperture</h3>
+              <p class="body-copy">Exploring theoretical dimensional structures and alternative models of physical reality.</p>
+              <button class="inline-link project-open-btn" type="button" data-project="aperture">
+                Open Research Panel
+                <svg viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M0 10H22M14 2l8 8-8 8"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — SYSTEM INTELLIGENCE -->
+    <section id="sec-intelligence" class="sec-intelligence ax-section" aria-label="System Intelligence">
+      <div class="wrap">
+        <div class="intel-header">
+          <div class="intel-header-left">
+            <p class="eyebrow"><span class="dot"></span>05 / INTELLIGENT SYSTEMS<span class="rule"></span></p>
+            <h2 class="display-lg">Complexity,<br><span class="outline-text">decoded</span><i class="accent-dot">.</i></h2>
+            <p class="lead-copy" style="margin-top:20px">
+              Intelligence is not simply the ability to process information. It is the ability to discover meaningful relationships within complexity. AXIOM explores computational systems that connect perception, reasoning, adaptation, and discovery.
+            </p>
+          </div>
+          <div class="intel-header-right">
+            <div class="sim-badge-row">
+              <span class="sim-badge">Simulated Telemetry · Conceptual Data</span>
+              <button id="intel-pause-btn" class="tech-toggle-btn" type="button" aria-pressed="false">Pause Simulation</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="intel-matrix">
+          <div class="intel-module intel-module--signal is-focused" data-module-label="Signal Analysis">
+            <div class="intel-mod-head">
+              <h3 class="intel-mod-title">Signal Analysis</h3>
+              <span class="intel-mod-code">MOD_01 · SIMULATED</span>
+            </div>
+            <div class="intel-canvas-wrap">
+              <canvas id="intel-signal" aria-label="Simulated signal waveform and spectrum visualization"></canvas>
+            </div>
+            <div class="intel-mod-foot">
+              <span>Dual-Channel Waveform</span>
+              <span>Conceptual Feed</span>
+            </div>
+          </div>
+
+          <div class="intel-module intel-module--sync" data-module-label="System Synchronization">
+            <div class="intel-mod-head">
+              <h3 class="intel-mod-title">System Synchronization</h3>
+              <span class="intel-mod-code">MOD_02 · SIMULATED</span>
+            </div>
+            <div class="intel-canvas-wrap">
+              <canvas id="intel-sync" aria-label="Simulated orbital phase synchronization diagram"></canvas>
+            </div>
+            <div class="intel-mod-foot">
+              <span>Orbital Phase Ring</span>
+              <span>Harmonic Lock</span>
+            </div>
+          </div>
+
+          <div class="intel-module intel-module--neural" data-module-label="Neural Architecture">
+            <div class="intel-mod-head">
+              <h3 class="intel-mod-title">Neural Architecture</h3>
+              <span class="intel-mod-code">MOD_03</span>
+            </div>
+            <div class="intel-canvas-wrap">
+              <canvas id="intel-neural" aria-label="Simulated layered neural network propagation diagram"></canvas>
+            </div>
+            <div class="intel-mod-foot">
+              <span>Directed Propagation</span>
+              <span>4 Layers · Sim</span>
+            </div>
+          </div>
+
+          <div class="intel-module intel-module--mapping" data-module-label="Spatial Mapping">
+            <div class="intel-mod-head">
+              <h3 class="intel-mod-title">Spatial Mapping</h3>
+              <span class="intel-mod-code">MOD_04</span>
+            </div>
+            <div class="intel-canvas-wrap">
+              <canvas id="intel-mapping" aria-label="Simulated polar lidar spatial mapping sweep"></canvas>
+            </div>
+            <div class="intel-mod-foot">
+              <span>Polar Coordinate Sweep</span>
+              <span>Conceptual Lidar</span>
+            </div>
+          </div>
+
+          <div class="intel-module intel-module--pattern" data-module-label="Pattern Recognition">
+            <div class="intel-mod-head">
+              <h3 class="intel-mod-title">Pattern Recognition</h3>
+              <span class="intel-mod-code">MOD_05</span>
+            </div>
+            <div class="intel-canvas-wrap">
+              <canvas id="intel-pattern" aria-label="Simulated phase-space attractor pattern diagram"></canvas>
+            </div>
+            <div class="intel-mod-foot">
+              <span>Phase-Space Attractor</span>
+              <span>Symbolic Model</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="intel-status-bar">
+          <span>Active Instrument: <strong id="intel-active-readout">Signal Analysis</strong></span>
+          <span>Notice: All displayed telemetry is procedural conceptual data created for visual exploration.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — THE EXPEDITION (Horizontal Scroll Narrative) -->
+    <section id="sec-expedition" class="sec-expedition ax-section" aria-label="The Expedition">
+      <div id="expedition-pin">
+        <div class="wrap expedition-head">
+          <p class="eyebrow"><span class="dot"></span>06 / THE JOURNEY<span class="rule"></span></p>
+          <h2 class="display-md">Every discovery begins with a question<i class="accent-dot">.</i></h2>
+        </div>
+
+        <div class="expedition-viewport">
+          <div id="expedition-track" class="expedition-track">
+            <article class="exp-phase exp-phase--1">
+              <div class="exp-phase-bg" aria-hidden="true"></div>
+              <div class="exp-num-col">
+                <span class="exp-phase-tag">PHASE_01</span>
+                <span class="exp-big-num">01</span>
+              </div>
+              <div class="exp-copy-col">
+                <h3 class="exp-title">Observation</h3>
+                <p class="exp-desc">Every breakthrough begins with the recognition of an unanswered question.</p>
+              </div>
+            </article>
+
+            <article class="exp-phase exp-phase--2">
+              <div class="exp-phase-bg" aria-hidden="true"></div>
+              <div class="exp-num-col">
+                <span class="exp-phase-tag">PHASE_02</span>
+                <span class="exp-big-num">02</span>
+              </div>
+              <div class="exp-copy-col">
+                <h3 class="exp-title">Hypothesis</h3>
+                <p class="exp-desc">Possibility becomes a framework for structured investigation.</p>
+              </div>
+            </article>
+
+            <article class="exp-phase exp-phase--3">
+              <div class="exp-phase-bg" aria-hidden="true"></div>
+              <div class="exp-num-col">
+                <span class="exp-phase-tag">PHASE_03</span>
+                <span class="exp-big-num">03</span>
+              </div>
+              <div class="exp-copy-col">
+                <h3 class="exp-title">Experimentation</h3>
+                <p class="exp-desc">Ideas encounter reality through controlled exploration.</p>
+              </div>
+            </article>
+
+            <article class="exp-phase exp-phase--4">
+              <div class="exp-phase-bg" aria-hidden="true"></div>
+              <div class="exp-num-col">
+                <span class="exp-phase-tag">PHASE_04</span>
+                <span class="exp-big-num">04</span>
+              </div>
+              <div class="exp-copy-col">
+                <h3 class="exp-title">Transformation</h3>
+                <p class="exp-desc">New understanding challenges established assumptions.</p>
+              </div>
+            </article>
+
+            <article class="exp-phase exp-phase--5">
+              <div class="exp-phase-bg" aria-hidden="true"></div>
+              <div class="exp-num-col">
+                <span class="exp-phase-tag">PHASE_05</span>
+                <span class="exp-big-num">05</span>
+              </div>
+              <div class="exp-copy-col">
+                <h3 class="exp-title">Beyond</h3>
+                <p class="exp-desc">Every answer reveals another frontier.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="expedition-rail">
+            <div class="exp-rail-buttons" aria-label="Expedition phases">
+              <button class="exp-rail-btn is-active" type="button">01 Observation</button>
+              <button class="exp-rail-btn" type="button">02 Hypothesis</button>
+              <button class="exp-rail-btn" type="button">03 Experimentation</button>
+              <button class="exp-rail-btn" type="button">04 Transformation</button>
+              <button class="exp-rail-btn" type="button">05 Beyond</button>
+            </div>
+            <div class="exp-rail-track" aria-hidden="true">
+              <div id="exp-rail-fill" class="exp-rail-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 — THE ARCHITECTURE -->
+    <section id="sec-architecture" class="sec-architecture ax-section" aria-label="The Architecture">
+      <div class="wrap">
+        <div class="arch-header">
+          <div class="arch-header-left">
+            <p class="eyebrow"><span class="dot"></span>07 / RESEARCH ENVIRONMENTS<span class="rule"></span></p>
+            <h2 class="display-lg">Built for the<br><span class="outline-text">unknown</span><i class="accent-dot">.</i></h2>
+          </div>
+          <div class="arch-header-right">
+            <p class="lead-copy">
+              Every environment shapes the possibilities within it. AXIOM imagines research spaces where architecture, technology, and human curiosity converge.
+            </p>
+          </div>
+        </div>
+
+        <div class="arch-featured">
+          <img class="is-active" src="assets/images/reactor-atlas.webp" loading="lazy" alt="AXIOM Central Reactor Chamber with concentric containment plates and glowing cyan plasma core">
+          <img src="assets/images/arch-quantum-lab.jpg" loading="lazy" alt="Monumental brutalist dark concrete subterranean quantum laboratory with suspended dilution chandelier">
+          <img src="assets/images/arch-observatory.jpg" loading="lazy" alt="Cantilevered black obsidian scientific observatory perched on a misty arctic volcanic glacier ridge">
+          <img src="assets/images/arch-experimental-div.jpg" loading="lazy" alt="Vast minimalist dark engineering testing bay with geometric acoustic baffles and diagonal cyan light shaft">
+          <div class="arch-featured-overlay">
+            <div class="arch-featured-caption">
+              <h3 id="arch-caption-title">Central Reactor Chamber</h3>
+              <p id="arch-caption-desc">Anchored deep beneath glacial bedrock, the primary experimental chamber frames the eight-plate containment ring inside a wet obsidian basin designed for optical calibration.</p>
+            </div>
+            <div id="arch-caption-specs" class="arch-featured-specs">DEPTH -420M · SPAN 48M · DIMENSION_001</div>
+          </div>
+        </div>
+
+        <div class="arch-selector-grid" role="tablist" aria-label="Facility concepts">
+          <button class="arch-tab is-active" type="button" role="tab" aria-selected="true">
+            <small>FACILITY 01</small>
+            <span>Central Reactor Chamber</span>
+          </button>
+          <button class="arch-tab" type="button" role="tab" aria-selected="false">
+            <small>FACILITY 02</small>
+            <span>Quantum Research Laboratory</span>
+          </button>
+          <button class="arch-tab" type="button" role="tab" aria-selected="false">
+            <small>FACILITY 03</small>
+            <span>Spatial Intelligence Observatory</span>
+          </button>
+          <button class="arch-tab" type="button" role="tab" aria-selected="false">
+            <small>FACILITY 04</small>
+            <span>Experimental Systems Division</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 — TRANSMISSION ARCHIVE -->
+    <section id="sec-archive" class="sec-archive ax-section" aria-label="Transmission Archive">
+      <div class="wrap">
+        <div class="archive-header">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>08 / KNOWLEDGE ARCHIVE<span class="rule"></span></p>
+            <h2 class="display-lg">Transmissions from<br>the <span class="outline-text">frontier</span><i class="accent-dot">.</i></h2>
+          </div>
+          <button class="primary" type="button" data-article="classical-computation">
+            Access the Archive
+            <svg viewBox="0 0 48 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M0 10H46M37 1l9 9-9 9"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="archive-grid">
+          <button class="archive-lead" type="button" data-article="classical-computation">
+            <div class="archive-lead-img">
+              <img src="assets/images/arch-quantum-lab.jpg" loading="lazy" alt="Quantum Research Laboratory interior with suspended cryogenic structure">
+            </div>
+            <span class="mono-meta" style="color:var(--ice)">01 · Quantum Systems · 4 Min Read</span>
+            <h3>Beyond Classical Computation</h3>
+            <p>An exploration of emerging computational paradigms and the questions they introduce.</p>
+          </button>
+
+          <div class="archive-list">
+            <button class="archive-row" type="button" data-article="architecture-of-intelligence">
+              <span class="archive-row-num">02</span>
+              <div class="archive-row-body">
+                <h3>The Architecture of Intelligence</h3>
+                <p>Investigating the relationship between perception, reasoning, and adaptive systems.</p>
+                <span class="archive-row-meta">Intelligent Systems · 5 Min Read</span>
+              </div>
+              <span class="archive-row-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="archive-row" type="button" data-article="nature-of-space">
+              <span class="archive-row-num">03</span>
+              <div class="archive-row-body">
+                <h3>Rethinking the Nature of Space</h3>
+                <p>A conceptual examination of spatial frameworks beyond conventional assumptions.</p>
+                <span class="archive-row-meta">Dimensional Science · 4 Min Read</span>
+              </div>
+              <span class="archive-row-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="archive-row" type="button" data-article="energy-as-foundation">
+              <span class="archive-row-num">04</span>
+              <div class="archive-row-body">
+                <h3>Energy as a Foundation for Discovery</h3>
+                <p>Exploring how experimental energy systems could shape future research environments.</p>
+                <span class="archive-row-meta">Advanced Energy · 5 Min Read</span>
+              </div>
+              <span class="archive-row-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10 — FINAL EXPERIENCE -->
+    <section id="sec-final" class="sec-final ax-section" aria-label="Final Experience">
+      <img class="final-bg-img" src="assets/images/expedition-frontier.jpg" loading="lazy" alt="">
+      <canvas id="final-canvas" aria-hidden="true"></canvas>
+      <div class="final-vignette" aria-hidden="true"></div>
+      <div class="guide final-guide" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="final-inner">
+        <p class="eyebrow"><span class="dot"></span>09 / THE NEXT FRONTIER<span class="rule"></span></p>
+        <h2 class="final-headline">The future is not waiting.</h2>
+        <p class="final-subheadline">Neither are we<i class="accent-dot">.</i></p>
+        <p class="lead-copy final-desc">
+          There will always be another question, another boundary, and another possibility beyond what we know.
+        </p>
+        <div class="final-ctas">
+          <button class="primary" type="button" data-scroll-to="#sec-research">
+            Begin the Next Exploration
+            <svg viewBox="0 0 48 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M0 10H46M37 1l9 9-9 9"/>
+            </svg>
+          </button>
+          <button class="btn-ghost" type="button" data-go="0">
+            Return to the Reactor
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ARCHITECTURAL FOOTER -->
+  <footer id="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-brand-name">AXIOM</p>
+          <p class="footer-brand-tag">Beyond the Limits of Reality.</p>
+          <p class="footer-disclaimer">AXIOM is a fictional speculative technology and research experience.</p>
+        </div>
+
+        <div class="footer-col footer-col--explore">
+          <h4>Explore</h4>
+          <ul>
+            <li><button type="button" data-go="1">Overview</button></li>
+            <li><a href="#sec-technologies" data-scroll-to="#sec-technologies">Technologies</a></li>
+            <li><a href="#sec-research" data-scroll-to="#sec-research">Research</a></li>
+            <li><a href="#sec-intelligence" data-scroll-to="#sec-intelligence">Intelligence</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--discover">
+          <h4>Discover</h4>
+          <ul>
+            <li><a href="#sec-archive" data-scroll-to="#sec-archive">Research Archive</a></li>
+            <li><a href="#sec-manifesto" data-scroll-to="#sec-manifesto">Our Manifesto</a></li>
+            <li><a href="#sec-architecture" data-scroll-to="#sec-architecture">Research Environments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--system">
+          <h4>System</h4>
+          <ul>
+            <li><button type="button" data-replay>Replay Opening</button></li>
+            <li><button type="button" data-audio-toggle aria-pressed="false">Sound Control (<span id="footer-audio-status">Off</span>)</button></li>
+            <li><button type="button" data-go="0">Back to Top</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <span class="footer-wordmark">AXIOM</span>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Navigation Dialog (#index) -->
+  <dialog id="index" aria-label="Navigation">
+    <div class="menu-shell">
+      <div class="menu-top-bar">
+        <div class="status"><i></i>Navigation Index<span></span></div>
+        <button id="close" type="button">Close <span>×</span></button>
+      </div>
+
+      <div class="menu-columns">
+        <div class="menu-col-list" aria-label="Website sections">
+          <button type="button" data-go="1"><small>01</small> Overview <span class="arrow">↗</span></button>
+          <a href="#sec-technologies" data-scroll-to="#sec-technologies"><small>02</small> Technologies <span class="arrow">↗</span></a>
+          <a href="#sec-research" data-scroll-to="#sec-research"><small>03</small> Research <span class="arrow">↗</span></a>
+          <a href="#sec-intelligence" data-scroll-to="#sec-intelligence"><small>04</small> Intelligence <span class="arrow">↗</span></a>
+          <a href="#sec-archive" data-scroll-to="#sec-archive"><small>05</small> Archive <span class="arrow">↗</span></a>
+        </div>
+
+        <div class="menu-col-list menu-scenes" aria-label="Opening sequence scenes">
+          <div class="mono-meta" style="margin-bottom:14px;color:var(--ice)">Opening Sequence</div>
+          <button type="button" data-go="0"><small>01</small> Reactor <span class="arrow">↗</span></button>
+          <button type="button" data-go=".36"><small>02</small> Aperture <span class="arrow">↗</span></button>
+          <button type="button" data-go=".68"><small>03</small> Transit <span class="arrow">↗</span></button>
+          <button type="button" data-go="1"><small>04</small> The other side <span class="arrow">↗</span></button>
+        </div>
+      </div>
+
+      <div class="menu-bottom">
+        <button id="replay" type="button" data-replay>↻ &nbsp; Replay opening</button>
+        <button class="audio" type="button" data-audio-toggle aria-pressed="false">
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="audio-label">Sound <b>off</b></span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Functional Project Research Dossier Dialog -->
+  <dialog id="project-modal" aria-label="Research program dossier">
+    <div class="modal-shell">
+      <div class="modal-bar">
+        <span id="pm-eyebrow" class="eyebrow" style="margin:0">01 / Spatial Intelligence</span>
+        <button class="modal-close-btn" type="button" data-modal-close>Close ×</button>
+      </div>
+      <h2 id="pm-title" class="modal-title">Project Horizon</h2>
+      <p id="pm-summary" class="modal-summary"></p>
+      <img id="pm-img" class="modal-hero-img" src="" alt="">
+      <div class="dossier-grid">
+        <div class="dossier-main">
+          <h3>Conceptual Thesis</h3>
+          <p id="pm-thesis"></p>
+          <h3>Experimental Approach</h3>
+          <p id="pm-approach"></p>
+          <h3>Speculative Scope</h3>
+          <p id="pm-outcome"></p>
+        </div>
+        <aside class="dossier-side">
+          <span id="pm-status" class="sim-badge" style="align-self:flex-start">Conceptual Research Program</span>
+          <div id="pm-params" class="tech-spec-list"></div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Functional Transmission Archive Article Reader Dialog -->
+  <dialog id="article-modal" aria-label="Transmission article reader">
+    <div class="modal-shell">
+      <div class="modal-bar">
+        <span id="am-issue" class="eyebrow" style="margin:0">Transmission 01</span>
+        <button class="modal-close-btn" type="button" data-modal-close>Close ×</button>
+      </div>
+      <h2 id="am-title" class="modal-title"></h2>
+      <p id="am-excerpt" class="modal-summary"></p>
+      <img id="am-img" class="modal-hero-img" src="" alt="">
+      <blockquote id="am-quote" class="article-pullquote"></blockquote>
+      <div id="am-body" class="article-body"></div>
+      <div class="modal-nav-foot">
+        <button id="am-prev" class="inline-link" type="button"></button>
+        <button id="am-next" class="inline-link" type="button"></button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Shared Compositor-Only Custom Cursor -->
+  <div id="cursor" aria-hidden="true"></div>
+
+  <script src="scripts/vendor-core.js?v=3"></script>
+  <script src="scripts/content-data.js?v=3"></script>
+  <script src="scripts/opening-bridge.js?v=3"></script>
+  <script src="scripts/reactor-3d.js?v=3"></script>
+  <script src="scripts/visuals-tech.js?v=3"></script>
+  <script src="scripts/site-main.js?v=3"></script>
+</body>
+</html>
